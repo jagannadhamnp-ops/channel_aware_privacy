@@ -1,0 +1,5 @@
+Data/
+results/*.joblib
+__pycache__/
+*.pyc
+.venv/
